@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karaoke</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">🎤</span>
+    <h1>KaraOK<span>Lab</span></h1>
+  </div>
+  <label class="upload-btn" for="file-input">
+    <span>＋ Enviar música</span>
+  </label>
+  <input id="file-input" type="file" accept="audio/*" hidden>
+</header>
+
+<main>
+  <section id="list-section">
+    <h2>Suas músicas</h2>
+    <div id="song-list" class="song-list"></div>
+    <p id="empty-msg" class="empty">Nenhuma música ainda. Envie uma para separar voz e instrumental!</p>
+  </section>
+</main>
+
+<div id="karaoke-modal" class="modal hidden">
+  <div class="modal-card">
+    <button id="close-modal" class="close-btn" title="Fechar">✕</button>
+    <h2 id="karaoke-title">Música</h2>
+    <div class="stage">
+      <audio id="karaoke-audio" preload="auto"></audio>
+      <div id="lyrics-display" class="lyrics"></div>
+    </div>
+    <div class="controls">
+      <button id="btn-edit" class="btn">✎ Editar letra</button>
+      <button id="btn-play" class="btn primary">▶ Tocar</button>
+      <button id="btn-restart" class="btn">↺ Recomeçar</button>
+      <span id="time-display" class="time">0:00 / 0:00</span>
+    </div>
+    <div id="edit-panel" class="edit-panel hidden">
+      <div class="edit-head">
+        <h3>Editar letra e timing</h3>
+        <div class="edit-actions">
+          <button id="btn-save-lyrics" class="btn primary">Salvar</button>
+          <button id="btn-cancel-edit" class="btn">Cancelar</button>
+        </div>
+      </div>
+      <div id="edit-list" class="edit-list"></div>
+    </div>
+  </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

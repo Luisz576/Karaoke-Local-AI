@@ -1,0 +1,1 @@
+In .env you need to place a hugging face token to run the song spliter

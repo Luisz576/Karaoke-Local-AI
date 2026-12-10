@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+demucs
+av<19
+faster-whisper
+soundfile
+torchaudio
+python-dotenv
